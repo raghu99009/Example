@@ -1,0 +1,36 @@
+Patient_ID,Name,Age,Gender,Blood_Group,Height_cm,Weight_kg,BP_mmHg,Heart_Rate_bpm,Blood_Sugar_mg_dL,Cholesterol_mg_dL,Hemoglobin_g_dL,Diagnosis,Doctor_Remarks,Checkup_Date
+G001,Patient_1,20,Female,O-,173,87,140/60,67,90,191,12.3,Diabetes,No concerns,2024-01-01
+G002,Patient_2,27,Male,B+,185,94,120/76,79,114,238,12.6,Normal,Medication started,2024-01-06
+G003,Patient_3,43,Female,AB-,159,53,131/75,71,102,204,15.4,High Cholesterol,Medication started,2024-01-11
+G004,Patient_4,18,Male,B-,148,107,137/67,96,85,151,13.8,Diabetes,Medication started,2024-01-16
+G005,Patient_5,31,Male,AB+,150,76,129/70,63,159,280,15.0,Normal,Lifestyle changes advised,2024-01-21
+G006,Patient_6,52,Female,A-,179,103,102/71,96,93,181,17.0,Hypertension,Follow-up required,2024-01-26
+G007,Patient_7,45,Female,O-,160,85,107/72,97,171,175,13.8,High Cholesterol,Medication started,2024-01-31
+G008,Patient_8,28,Female,O-,187,63,117/71,66,140,251,17.2,Hypertension,Medication started,2024-02-05
+G009,Patient_9,33,Female,A-,182,90,127/85,99,172,277,14.4,Normal,Medication started,2024-02-10
+G010,Patient_10,49,Female,B+,164,98,134/61,83,95,212,15.4,Normal,Follow-up required,2024-02-15
+G011,Patient_11,60,Male,A+,152,48,128/81,95,152,155,11.5,Diabetes,Medication started,2024-02-20
+G012,Patient_12,20,Male,AB+,179,47,137/62,82,160,239,14.7,High Cholesterol,Follow-up required,2024-02-25
+G013,Patient_13,55,Male,AB-,147,79,128/66,74,129,256,14.2,Normal,No concerns,2024-03-01
+G014,Patient_14,20,Male,O-,156,61,110/70,98,80,252,11.6,Normal,Lifestyle changes advised,2024-03-06
+G015,Patient_15,66,Female,AB-,190,106,134/77,84,148,196,17.0,Normal,Follow-up required,2024-03-11
+G016,Patient_16,69,Male,B-,161,56,108/88,84,122,240,14.1,High Cholesterol,Medication started,2024-03-16
+G017,Patient_17,66,Female,A-,155,78,131/70,98,147,155,15.0,Anemia,Lifestyle changes advised,2024-03-21
+G018,Patient_18,63,Female,AB+,183,100,109/81,62,178,158,15.1,Diabetes,No concerns,2024-03-26
+G019,Patient_19,50,Female,B+,149,109,132/87,81,104,184,13.4,High Cholesterol,Follow-up required,2024-03-31
+G020,Patient_20,27,Male,B+,148,62,125/76,61,116,211,16.2,Hypertension,No concerns,2024-04-05
+G021,Patient_21,35,Female,O-,182,62,125/81,74,140,234,14.6,Diabetes,Follow-up required,2024-04-10
+G022,Patient_22,68,Female,AB-,156,94,104/61,83,176,174,16.0,Diabetes,Lifestyle changes advised,2024-04-15
+G023,Patient_23,52,Female,O-,182,67,108/84,87,99,239,13.4,High Cholesterol,Follow-up required,2024-04-20
+G024,Patient_24,32,Female,B-,158,80,101/76,84,151,198,13.3,Normal,No concerns,2024-04-25
+G025,Patient_25,31,Female,B-,164,103,111/65,79,151,179,14.0,Normal,No concerns,2024-04-30
+G026,Patient_26,51,Male,O+,158,46,139/66,92,93,227,14.2,Diabetes,No concerns,2024-05-05
+G027,Patient_27,45,Male,A+,170,103,113/63,72,131,213,12.7,Normal,Lifestyle changes advised,2024-05-10
+G028,Patient_28,64,Female,O-,169,94,125/73,81,178,192,16.3,Diabetes,No concerns,2024-05-15
+G029,Patient_29,39,Female,O-,150,104,110/86,77,76,218,15.8,Hypertension,No concerns,2024-05-20
+G030,Patient_30,51,Female,B+,170,67,117/77,71,161,182,11.2,High Cholesterol,Lifestyle changes advised,2024-05-25
+G031,Patient_31,32,Female,A-,182,72,105/77,98,118,276,12.8,Anemia,Follow-up required,2024-05-30
+G032,Patient_32,34,Male,B-,150,93,128/64,62,73,243,14.8,Diabetes,No concerns,2024-06-04
+G033,Patient_33,32,Male,B-,182,53,104/81,68,164,224,11.9,Normal,Follow-up required,2024-06-09
+G034,Patient_34,56,Male,AB-,183,54,130/69,69,76,208,12.3,Normal,Follow-up required,2024-06-14
+G035,Patient_35,35,Male,AB-,148,97,112/74,98,147,271,17.1,Normal,No concerns,2024-06-19
